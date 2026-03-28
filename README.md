@@ -14,6 +14,7 @@
   </  div>
 </div>
 </div>
+
 ## 🧠 About Me
 I’m **Ahmed Shaheen**, an AI & ML Engineer with strong experience in:
 
@@ -778,7 +779,7 @@ module.exports = {
 
 Models and Assets used in the project can be found [here](https://drive.google.com/drive/folders/1KVU8iaH0E_JFtShNiR3BgCSA3pawXY4Z)
 
-##📫 Contact
+## 📫 Contact
 LinkedIn: www.linkedin.com/in/ahmedsabershaheen
 GitHub: https://github.com/1ahmedshaheen
-Email: ahmedsabershaheen.com
+Email: ahmedsabershaheen@gmail.com
