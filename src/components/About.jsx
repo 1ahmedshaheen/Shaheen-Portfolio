@@ -47,11 +47,15 @@ const About = () => {
         variants={fadeIn("", "", 0.1, 1)}
         className='mt-4 text-secondary text-[17px] max-w-3xl leading-[30px]'
       >
-        I'm a skilled software developer with experience in TypeScript and
-        JavaScript, and expertise in frameworks like React, Node.js, and
-        Three.js. I'm a quick learner and collaborate closely with clients to
-        create efficient, scalable, and user-friendly solutions that solve
-        real-world problems. Let's work together to bring your ideas to life!
+        I am an AI & Machine Learning Engineer with a strong passion for data-driven problem solving.
+        I specialize in Data Science, Data Analysis, and building intelligent systems that transform raw data into valuable insights.
+
+        Alongside my technical work, I serve as an Assistant Teacher at the Faculty of Science, 
+        Computer Science Department – Damietta University (2026), where I help students understand 
+        programming fundamentals, data structures, and modern AI concepts.
+
+        I enjoy working on real-world projects, exploring new technologies, and creating efficient, 
+        scalable solutions that bridge the gap between theory and application.
       </motion.p>
 
       <div className='mt-20 flex flex-wrap gap-10'>

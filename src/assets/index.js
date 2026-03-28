@@ -20,11 +20,22 @@ import redux from "./tech/redux.png";
 import tailwind from "./tech/tailwind.png";
 import typescript from "./tech/typescript.png";
 import threejs from "./tech/threejs.svg";
+import python from "./tech/python.png";
+import numpy from "./tech/numpy.png";
+import tensorflow from "./tech/tensorflow.png";
+import powerbi from "./tech/powerbi.png";
+import sql from "./tech/sql.png";
+import pytorch from "./tech/pytorch.png";
+
 
 import meta from "./company/meta.png";
 import shopify from "./company/shopify.png";
 import starbucks from "./company/starbucks.png";
 import tesla from "./company/tesla.png";
+import youth from "./company/youth.png";
+import iti from "./company/iti.png";
+import science from "./company/science.png";
+import qworld from "./company/qworld.png";
 
 import carrent from "./carrent.png";
 import jobit from "./jobit.png";
@@ -51,6 +62,12 @@ export {
   redux,
   tailwind,
   typescript,
+  python,
+  numpy,
+  tensorflow,
+  powerbi,
+  sql,
+  pytorch,
   threejs,
   meta,
   shopify,
@@ -59,4 +76,8 @@ export {
   carrent,
   jobit,
   tripguide,
+  youth,
+  iti,
+  science,
+  qworld,
 };
