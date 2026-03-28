@@ -1,9 +1,5 @@
 <div align="center">
-  <br />
-    <a href="https://youtu.be/0fYi8SGA20k?feature=shared" target="_blank">
-      <img src="https://github.com/adrianhajdin/project_3D_developer_portfolio/assets/151519281/4722160a-8e61-403f-a905-728feae1f7e6" alt="Project Banner">
-    </a>
-  <br />
+ 
 
   <div>
     <img src="https://img.shields.io/badge/-React_JS-black?style=for-the-badge&logoColor=white&logo=react&color=61DAFB" alt="react.js" />
@@ -11,12 +7,40 @@
     <img src="https://img.shields.io/badge/-Tailwind_CSS-black?style=for-the-badge&logoColor=white&logo=tailwindcss&color=06B6D4" alt="tailwindcss" />
   </div>
 
-  <h3 align="center">A 3D Ahmed Shaheen Portfolio</h3>
-
-   <div align="center">
-     Build this project step by step with our detailed tutorial on <a href="https://www.youtube.com/@javascriptmastery/videos" target="_blank"><b>JavaScript Mastery</b></a> YouTube. Join the JSM family!
-    </div>
+<h3 align="center">🚀 Ahmed Shaheen 3D Portfolio</h3>
+   < align="center">
+    A modern interactive 3D portfolio showcasing my journey in
+    <b>AI Engineering, Full Stack Development, Computer Vision, Data Science, and Problem Solving</b>.
+  </  div>
 </div>
+</div>
+## 🧠 About Me
+I’m **Ahmed Shaheen**, an AI & ML Engineer with strong experience in:
+
+- Artificial Intelligence
+- Machine Learning
+- Computer Vision
+- Data Mining
+- Full Stack Development
+- Data Science
+- Problem Solving
+- Research & Academic Projects
+
+I built this portfolio to reflect both my **technical depth** and **creative engineering mindset**.
+
+## 📌 Overview
+This portfolio represents my technical journey as an **AI & ML Engineer**.
+
+It highlights:
+- 💡 Real-world projects
+- 🤖 AI / ML experience
+- 🌐 Full Stack development skills
+- 📊 Data analytics and visualization
+- 🧠 Problem-solving mindset
+- 🎓 academic excellence and achievements
+
+The goal of this portfolio is to combine **creative 3D web experiences** with **professional personal branding**.
+
 
 ## 📋 <a name="table">Table of Contents</a>
 
@@ -32,10 +56,6 @@
 ## <a name="introduction">🤖 Introduction</a>
 
 By developing this project, you will gain hands-on experience in crafting immersive web experiences, mastering 3D libraries, and implementing engaging animations. The combination of creativity and technical skills showcased in this project serves as an excellent learning opportunity for developers seeking to enhance their portfolio and captivate users with cutting-edge web design.
-
-If you're getting started and need assistance or face any bugs, join our active Discord community with over 27k+ members. It's a place where people help each other out.
-
-<a href="https://discord.com/invite/n6EdbFJ" target="_blank"><img src="https://github.com/sujatagunale/EasyRead/assets/151519281/618f4872-1e10-42da-8213-1d69e486d02e" /></a>
 
 ## <a name="tech-stack">⚙️ Tech Stack</a>
 
@@ -82,8 +102,8 @@ Make sure you have the following installed on your machine:
 **Cloning the Repository**
 
 ```bash
-git clone git@github.com:adrianhajdin/project_3D_developer_portfolio.git
-cd project_3D_developer_portfolio
+git clone https://github.com/1ahmedshaheen/Shaheen-Portfolio.git
+cd Shaheen-Portfolio
 ```
 
 **Installation**
@@ -758,12 +778,7 @@ module.exports = {
 
 Models and Assets used in the project can be found [here](https://drive.google.com/drive/folders/1KVU8iaH0E_JFtShNiR3BgCSA3pawXY4Z)
 
-## <a name="more">🚀 More</a>
-
-**Advance your skills with Next.js Pro Course**
-
-Enjoyed creating this project? Dive deeper into our PRO courses for a richer learning experience. They're packed with detailed explanations, cool features, and exercises to boost your skills. Give it a go!
-
-<a href="https://www.jsmastery.pro/ultimate-next-course" target="_blank">
-<img src="https://i.ibb.co/804sPK6/Image-720.png" alt="Project Banner">
-</a>
+##📫 Contact
+LinkedIn: www.linkedin.com/in/ahmedsabershaheen
+GitHub: https://github.com/1ahmedshaheen
+Email: ahmedsabershaheen.com
