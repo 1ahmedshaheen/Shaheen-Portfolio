@@ -8,10 +8,10 @@
   </div>
 
 <h3 align="center">🚀 Ahmed Shaheen 3D Portfolio</h3>
-   < align="center">
+   <div align="center">
     A modern interactive 3D portfolio showcasing my journey in
     <b>AI Engineering, Full Stack Development, Computer Vision, Data Science, and Problem Solving</b>.
-  </  div>
+  </div>
 </div>
 </div>
 
@@ -780,6 +780,5 @@ module.exports = {
 Models and Assets used in the project can be found [here](https://drive.google.com/drive/folders/1KVU8iaH0E_JFtShNiR3BgCSA3pawXY4Z)
 
 ## 📫 Contact
-LinkedIn: www.linkedin.com/in/ahmedsabershaheen
-GitHub: https://github.com/1ahmedshaheen
-Email: ahmedsabershaheen@gmail.com
+LinkedIn: [Ahmed Shaheen's LinkedIn](www.linkedin.com/in/ahmedsabershaheen)
+GitHub: [Ahmed Shaheen's GitHub](https://github.com/1ahmedshaheen)
